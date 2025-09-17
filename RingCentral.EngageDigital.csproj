@@ -1,34 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
-
   <PropertyGroup>
-    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <TargetFramework>netcoreapp3.1</TargetFramework>
     <AssemblyName>RingCentral.EngageDigital</AssemblyName>
-    <PackageId>RingCentral.EngageDigital</PackageId>
-    <OutputType>Library</OutputType>
-    <Authors>João Almeida</Authors>
-    <Company>Microsoft</Company>
     <AssemblyTitle>RingCentralEngageDigital</AssemblyTitle>
-    <Description>RingCentral Engage Digital C# client SDK</Description>
-    <Copyright>No Copyright</Copyright>
-    <GenerateRuntimeConfigurationFiles>true</GenerateRuntimeConfigurationFiles>
+    <Authors>João Almeida</Authors>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
-    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
-    <RootNamespace>RingCentral.EngageDigital</RootNamespace>
-    <Version>1.0.5</Version>
+    <Company>Microsoft</Company>
+    <Copyright>No Copyright</Copyright>
+    <Description>RingCentral Engage Digital C# client SDK</Description>
     <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\RingCentral.EngageDigital.xml</DocumentationFile>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+    <GenerateRuntimeConfigurationFiles>true</GenerateRuntimeConfigurationFiles>
+    <OutputType>Library</OutputType>
+    <PackageId>RingCentral.EngageDigital</PackageId>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/joalmeid/engage-digital-client-csharp</RepositoryUrl>
-    <RepositoryType>git</RepositoryType>
     <PackageReleaseNotes>RingCentralEngageDigital C# Pre-release</PackageReleaseNotes>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/joalmeid/engage-digital-client-csharp</RepositoryUrl>
+    <RootNamespace>RingCentral.EngageDigital</RootNamespace>
+    <TargetFramework>net8.0</TargetFramework>
+    <Version>1.0.5</Version>
   </PropertyGroup>
-
   <ItemGroup>
-      <PackageReference Include="CompareNETObjects" Version="4.57.0" />
-      <PackageReference Include="JsonSubTypes" Version="1.5.2" />
-      <PackageReference Include="Newtonsoft.Json" Version="12.0.1" />
-      <PackageReference Include="RestSharp" Version="106.10.1" />
-      <PackageReference Include="System.ComponentModel.Annotations" Version="4.5.0" />
+    <PackageReference Include="RestSharp" Version="112.0.0"></PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.SystemWebAdapters" Version="2.0.0"></PackageReference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3"></PackageReference>
+    <PackageReference Include="JsonSubTypes" Version="2.0.1"></PackageReference>
+    <PackageReference Include="CompareNETObjects" Version="4.83.0"></PackageReference>
+    <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0"></PackageReference>
   </ItemGroup>
-
 </Project>
